@@ -20,7 +20,7 @@ jobs:
       root: ${{ steps.changes.outputs.root }}
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Check for changes
         uses: dorny/paths-filter@v3
@@ -50,7 +50,7 @@ jobs:
         working-directory: examples/dashboard
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Setup Node.js and pnpm
         uses: ./.github/actions/setup-node-pnpm
@@ -68,7 +68,7 @@ jobs:
         working-directory: examples/langgraph-backend
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Setup UV environment
         uses: astral-sh/setup-uv@v6
@@ -104,7 +104,7 @@ jobs:
     if: needs.changes.outputs.frontend == 'true' || needs.changes.outputs.root == 'true'
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
       - name: Setup Node.js and pnpm
         uses: ./.github/actions/setup-node-pnpm
       - name: Lint frontend
@@ -117,7 +117,7 @@ jobs:
     if: needs.changes.outputs.backend == 'true' || needs.changes.outputs.root == 'true'
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
       - name: Setup UV environment
         uses: astral-sh/setup-uv@v6
         with:
@@ -140,7 +140,7 @@ jobs:
     if: needs.changes.outputs.frontend == 'true' || needs.changes.outputs.root == 'true'
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
       - name: Setup Node.js and pnpm
         uses: ./.github/actions/setup-node-pnpm
       - name: Typecheck frontend
@@ -153,7 +153,7 @@ jobs:
     if: needs.changes.outputs.backend == 'true' || needs.changes.outputs.root == 'true'
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
       - name: Setup UV environment
         uses: astral-sh/setup-uv@v6
         with:
@@ -176,7 +176,7 @@ jobs:
     if: needs.changes.outputs.frontend == 'true' || needs.changes.outputs.root == 'true'
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
       - name: Setup Node.js and pnpm
         uses: ./.github/actions/setup-node-pnpm
       - name: Test frontend
@@ -189,7 +189,7 @@ jobs:
     if: needs.changes.outputs.backend == 'true' || needs.changes.outputs.root == 'true'
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
       - name: Setup UV environment
         uses: astral-sh/setup-uv@v6
         with:
@@ -212,7 +212,7 @@ jobs:
     if: needs.changes.outputs.frontend == 'true' || needs.changes.outputs.root == 'true'
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
       - name: Setup Node.js and pnpm
         uses: ./.github/actions/setup-node-pnpm
       - name: Lint package
@@ -225,7 +225,7 @@ jobs:
     if: needs.changes.outputs.frontend == 'true' || needs.changes.outputs.root == 'true'
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
       - name: Setup Node.js and pnpm
         uses: ./.github/actions/setup-node-pnpm
       - name: Typecheck package
@@ -238,7 +238,7 @@ jobs:
     if: needs.changes.outputs.frontend == 'true' || needs.changes.outputs.root == 'true'
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
       - name: Setup Node.js and pnpm
         uses: ./.github/actions/setup-node-pnpm
       - name: Test package
@@ -288,7 +288,7 @@ jobs:
         working-directory: examples/dashboard
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Setup Node.js and pnpm
         uses: ./.github/actions/setup-node-pnpm
